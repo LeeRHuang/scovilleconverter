@@ -44,11 +44,6 @@ export default function PepperGrid() {
             </div>
           ))}
         </div>
-
-        {/* AdSense Slot Placeholder */}
-        <div id="adsense-slot" className="mt-16 p-8 border-2 border-dashed border-gray-200 rounded-lg text-center text-gray-400 text-sm">
-          Secondary Advertisement Slot
-        </div>
       </div>
     </section>
   );

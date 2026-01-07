@@ -83,11 +83,6 @@ export default function Calculator() {
           </div>
           <p className="text-red-800 font-medium">{intensity.advice}</p>
         </div>
-
-        {/* AdSense Slot Placeholder */}
-        <div id="adsense-slot" className="mt-8 p-4 border-2 border-dashed border-gray-200 rounded-lg text-center text-gray-400 text-sm">
-          Advertisement Slot
-        </div>
       </div>
     </div>
   );
